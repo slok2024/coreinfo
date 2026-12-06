@@ -1,7 +1,8 @@
 # coreinfo
 一个专门为 Go 语言开发者和系统运维人员设计的硬件特性检测工具。
 
-<img width="752" height="884" alt="image" src="https://github.com/user-attachments/assets/48b18e19-5c32-44d9-a802-aacdad280475" />
+<img width="982" height="894" alt="image" src="https://github.com/user-attachments/assets/34475893-4c5b-4f0d-8d9d-8cec0cd73b7f" />
+
 
 这个项目是一个专门为 Go 语言开发者和系统运维人员设计的硬件特性检测工具。它将微软 Sysinternals 家族中的专业内核检测工具 Coreinfo 与 Python 的图形化界面（Tkinter）相结合，旨在快速判定当前处理器对 Go 编译指令集等级（GOAMD64）的支持情况。
 
